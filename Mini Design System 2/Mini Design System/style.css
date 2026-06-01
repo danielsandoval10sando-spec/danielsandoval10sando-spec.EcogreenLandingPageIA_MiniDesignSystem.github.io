@@ -1,0 +1,272 @@
+/* =========================
+   DISEÑO DE COMPONENTES
+========================= */
+
+:root {
+
+  /* COLORES */
+
+  --primary: #6ba368;
+  --accent: #396d53;
+  --text: #000;
+  --bg: #ffff;
+
+  /* TIPOGRAFÍA */
+
+  --font-title: 'Poppins', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --text-lg: 3rem;
+  --text-md: 1rem;
+  --text-sm: 0.8rem;
+
+  /* SPACING */
+
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+
+}
+
+
+/* =========================
+   ESTILOS GLOBALES
+========================= */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  color: var(--text);
+
+  margin: 0;
+  padding: var(--space-lg);
+
+  line-height: 1.6;
+}
+
+section {
+  margin-top: var(--space-lg);
+}
+
+h1,
+h2 {
+  font-family: var(--font-title);
+}
+
+h1 {
+  font-size: var(--text-lg);
+}
+
+p {
+  font-size: var(--text-md);
+}
+
+small {
+  font-size: var(--text-sm);
+}
+
+
+/* =========================
+   COLORES
+========================= */
+
+.colors {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.color-card {
+  width: 140px;
+  height: 140px;
+
+  padding: var(--space-md);
+
+  border-radius: 16px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.accent {
+  background-color: var(--accent);
+  color: white;
+}
+
+.dark {
+  background-color: var(--text);
+  color: white;
+}
+
+.light {
+  background-color: #fff2de;
+  border: 1px solid #d1d5db;
+}
+
+.bgdark {
+  background-color: #0d2d27;
+  color: white;
+}
+
+.detalles {
+  background-color: #f96015;
+  color: white;
+}
+
+.detalles-2 {
+  background-color: #ffc926;
+  color: black;
+}
+
+
+
+/* =========================
+   BOTÓN
+========================= */
+
+.btn {
+  background-color: var(--primary);
+  color: white;
+
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  font-weight: bold;
+
+  padding: var(--space-md);
+
+  border: none;
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+  background-color: #fff2de;
+
+  padding: var(--space-lg);
+
+  border-radius: 16px;
+
+  border: 2px solid #0d2d27;
+
+  max-width: 400px;
+}
+
+.card-2 {
+  background-color: #fff;
+
+  padding: var(--space-lg);
+
+  border-radius: 16px;
+
+  border: 2px solid #0d2d27;
+
+  max-width: 400px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.input {
+  padding: var(--space-md);
+
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+
+  border: 2px solid #0d2d27;
+  border-radius: 8px;
+
+  width: 300px;
+}
+
+.input:focus {
+  outline: 2px solid var(--primary);
+}
+
+
+/* =========================
+   BADGE
+========================= */
+
+.badge {
+  background-color: var(--accent);
+
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 999px;
+
+  font-size: var(--text-sm);
+
+  margin-right: var(--space-sm);
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  display: flex;
+
+  gap: var(--space-lg);
+
+  background-color: white;
+
+  padding: var(--space-md);
+
+  border-radius: 8px;
+}
+
+.navbar a {
+  color: var(--text);
+
+  text-decoration: none;
+
+  font-weight: bold;
+}
+
+
+/* =========================
+   AVATAR
+========================= */
+
+.avatar-card {
+  background-color: white;
+
+  padding: var(--space-lg);
+
+  border-radius: 16px;
+
+  border: 2px solid #0d2d27;
+
+  max-width: 250px;
+
+  text-align: center;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+
+  border-radius: 50%;
+}
